@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.9.7.0",
+        "changelog": "A finished movie asks for its rating once (Jellyfin reports the finish twice). Includes 1.9.6.0: stopping one thing and playing another brings the Live Activity back.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/nerdspar/jellyfin-plugin-seek/releases/download/v1.9.7.0/seek_1.9.7.0.zip",
+        "checksum": "17d1196e08d196552e409245c92456cc",
+        "timestamp": "2026-12-19T04:49:07Z"
+      },
+      {
         "version": "1.9.6.0",
         "changelog": "Stopping something and playing something else brings the Live Activity back (it was skipped when the system player session was still open).",
         "targetAbi": "12.0.0.0",
