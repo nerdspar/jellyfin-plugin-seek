@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.9.6.0",
+        "changelog": "Stopping something and playing something else brings the Live Activity back (it was skipped when the system player session was still open).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/nerdspar/jellyfin-plugin-seek/releases/download/v1.9.6.0/seek_1.9.6.0.zip",
+        "checksum": "00250a95546c9f518f4623254f75d172",
+        "timestamp": "2026-12-19T02:09:43Z"
+      },
+      {
         "version": "1.9.5.0",
         "changelog": "A finish no one started again (Neptune re-reporting an old session) is no longer another play",
         "targetAbi": "12.0.0.0",
